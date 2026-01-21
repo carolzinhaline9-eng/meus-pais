@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Amo vocês ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: white;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      color: #d10000;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    .coracao {
+      width: 90px;
+      height: 90px;
+      background: red;
+      position: relative;
+      transform: rotate(-45deg);
+      margin: 15px 0;
+    }
+
+    .coracao::before,
+    .coracao::after {
+      content: "";
+      width: 90px;
+      height: 90px;
+      background: red;
+      border-radius: 50%;
+      position: absolute;
+    }
+
+    .coracao::before {
+      top: -45px;
+      left: 0;
+    }
+
+    .coracao::after {
+      left: 45px;
+      top: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Amo vocês ❤️</h1>
+  <div class="coracao"></div>
+  <p>mamãe e papai</p>
+</body>
+</html>
+
+
